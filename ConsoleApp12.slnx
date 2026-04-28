@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConsoleApp1/Client.csproj" />
+  <Project Path="ConsoleApp12/Server.csproj" />
+</Solution>
